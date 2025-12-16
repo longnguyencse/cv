@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Long Nguyen - Resume</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #ffffff;
+      color: #000;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      margin-bottom: 5px;
+    }
+
+    h2 {
+      border-bottom: 2px solid #ddd;
+      padding-bottom: 5px;
+      margin-top: 30px;
+    }
+
+    h3 {
+      margin-bottom: 5px;
+      margin-top: 20px;
+    }
+
+    p {
+      margin: 4px 0;
+    }
+
+    ul {
+      padding-left: 20px;
+      margin-top: 8px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .job {
+      margin-bottom: 25px;
+    }
+
+    .project {
+      margin-bottom: 20px;
+    }
+
+    .contact {
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+  <header>
+    <h1>Long Nguyen</h1>
+    <p class="contact">
+      quoclong.nguyen.cs@gmail.com |
+      Long.N (LinkedIn) |
+      Long.N (GitHub) |
+      (+84) 039.292.5579
+    </p>
+  </header>
+
+  <section>
+    <h2>Technical Skills</h2>
+    <ul>
+      <li><strong>Backend:</strong> Spring Boot (Java 8+), NestJS (TypeScript), FastAPI (Python), Socket.IO, basic .NET Core (C#)</li>
+      <li><strong>DevOps:</strong> AWS, Terraform, CloudFormation, Ansible, Kubernetes, Docker</li>
+      <li><strong>Databases:</strong> MySQL, PostgreSQL, MongoDB, Redis; basic Elasticsearch, InfluxDB, Hazelcast, H2, HDFS</li>
+      <li><strong>Query engines & Queue:</strong> Apache Spark, Trino, Kafka, RabbitMQ</li>
+      <li><strong>Code analysis:</strong> SonarQube, OWASP, Snyk Code</li>
+      <li><strong>Others:</strong> Hadoop, Spark, Storm, Debezium, Apache Camel</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <p><strong>Bach Khoa University (BKU)</strong>, Ho Chi Minh City, Vietnam</p>
+    <p>B.Eng. Faculty of Computer Science and Engineering (2011 – 2016)</p>
+    <ul>
+      <li>Computer Science – GPA: 7.3/10</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+
+    <div class="job">
+      <h3>Software Engineer – 3+ years</h3>
+      <p>Sep 2020 – Jun 2023 / Mar 2025 – Present</p>
+      <p><strong>Jio Health</strong> – Healthcare Platform</p>
+      <ul>
+        <li>Owned reliability for Pharmacy & Medical Lab modules with 99.95% uptime (250K+ daily transactions)</li>
+        <li>Optimized Redis & connection pools; reduced API latency from 5–6s to ~200ms</li>
+        <li>Designed SAGA & transactional outbox patterns, reducing order errors by 90%</li>
+        <li>Migrated monolith to ECS microservices, scaling to 10K+ RPS</li>
+        <li>IaC with CloudFormation & Ansible, reducing setup time from 8h to 45m</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <h3>Senior Software Engineer – 5 months</h3>
+      <p>Oct 2024 – Mar 2025</p>
+      <p><strong>VinHms – Vingroup</strong></p>
+      <ul>
+        <li>Owned reliability for Front Office & Finance Control modules (100+ hotels, 99.9% SLA)</li>
+        <li>Integrated Looker, digital signage, optimized performance & reduced infra cost</li>
+        <li>Stack: Spring Boot, Aurora, Redis, Kafka, AWS, Datadog, Okta</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <h3>Senior Software Engineer – 2 years</h3>
+      <p>Jun 2023 – Sep 2024</p>
+      <p><strong>Devbase – Fintech Automation</strong></p>
+      <ul>
+        <li>Led project end-to-end including DevOps and full-stack delivery</li>
+        <li>IaC with Terraform & Ansible</li>
+        <li>Stack: NestJS, NextJS, MongoDB, PostgreSQL, GCP, DO</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <h3>Full Stack Engineer – 2 years</h3>
+      <p>Dec 2019 – Sep 2020</p>
+      <p><strong>Snap Innovations</strong></p>
+      <ul>
+        <li>Built automated trading bots using predefined signals</li>
+        <li>Applied Template Method Pattern for multi-exchange support</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <h3>Java Engineer – 8 months</h3>
+      <p>Apr 2019 – Dec 2019</p>
+      <p><strong>Innotech Vietnam</strong></p>
+      <ul>
+        <li>Built system from scratch and handled DevOps & CI/CD</li>
+        <li>Stack: Spring Boot, K8s, Rancher, OpenStack, Ceph</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <h3>Java / JavaScript Engineer – 4+ years</h3>
+      <p>Nov 2015 – Apr 2019</p>
+      <p><strong>Ikorn Solutions</strong></p>
+      <ul>
+        <li>Developed enterprise systems & data lake platforms</li>
+        <li>Built Spark & NiFi pipelines, customized Kibana</li>
+      </ul>
+    </div>
+
+  </section>
+
+  <section>
+    <h2>Notable Projects</h2>
+
+    <div class="project">
+      <h3>DevOps Platform</h3>
+      <ul>
+        <li>AWS, Jenkins, Elastic APM, Grafana, Docker, GitHub CI/CD</li>
+        <li>Infrastructure optimization & monitoring</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <h3>E-commerce Pharmacy Ecosystem</h3>
+      <ul>
+        <li>Retail & wholesale pharmacy with ERP integration</li>
+        <li>SAGA, CQRS, Outbox, Redis, ECS, SQS</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <h3>Bluon – Realtime Platform</h3>
+      <ul>
+        <li>WebSocket chat & video conferencing</li>
+        <li>NestJS, Socket.IO, MongoDB, RabbitMQ</li>
+      </ul>
+    </div>
+
+  </section>
+
+</div>
+
+</body>
+</html>
